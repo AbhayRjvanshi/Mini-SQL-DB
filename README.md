@@ -1,5 +1,8 @@
 # SQLite-Lite: A Minimal SQL Database Engine
 
+[![CI](https://github.com/AbhayRjvanshi/Mini-SQL-Query-Database/actions/workflows/ci.yml/badge.svg)](https://github.com/AbhayRjvanshi/Mini-SQL-Query-Database/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## 1. Introduction & Project Overview
 
 ### What is SQLite-Lite?
