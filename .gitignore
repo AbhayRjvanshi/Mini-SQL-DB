@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+env/
+venv/
+ENV/
+.env
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+*.egg-info/
+dist/
+build/
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Unit test / coverage reports
+.coverage
+coverage.xml
+htmlcov/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Logs
+*.log
+
+# Ignore local database dumps or backups (uncomment if needed)
+# data/*.db
+# data/*.sqlite
